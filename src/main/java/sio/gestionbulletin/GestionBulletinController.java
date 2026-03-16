@@ -268,13 +268,13 @@ public class GestionBulletinController implements Initializable
         }
 
         Double noteNew = Double.parseDouble(txtNouvelleNote.getText()) ;
-//        String etudiant1 = tvEtudiants.getSelectionModel().getSelectedItem().toString();
-//
-//        etudiantSelectionne = new Etudiant(etudiant1, noteNew);
+        String etudiant1 = tvEtudiants.getSelectionModel().getSelectedItem().toString();
+
+        etudiantSelectionne = new Etudiant(etudiant1, noteNew);
 
         tvEtudiants.getSelectionModel().getSelectedItem().modifierNote(noteNew);
 
-
+        tvEtudiants.setItems(FXCollections.observableArrayList(devoirSelectionne.getLesEtudiants()));
 
         tvEtudiants.setItems(FXCollections.observableArrayList(lesEtudiants));
 
