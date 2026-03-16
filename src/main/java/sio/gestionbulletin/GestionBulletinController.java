@@ -208,9 +208,6 @@ public class GestionBulletinController implements Initializable
             tvDevoirs.setItems(FXCollections.observableArrayList(matiereSelectionne.getLesDevoirs()));
 
 
-
-
-
             txtMoyenneMatiere.setText(matiereSelectionne.calculerMoyenneMatiere());
         }
 

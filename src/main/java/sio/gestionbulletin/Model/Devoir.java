@@ -41,9 +41,15 @@ public class Devoir
     public String calculerMoyenneDevoir()
     {
         Etudiant nbNote =  lesEtudiants.get(lesEtudiants.size() - 1);
+        Double noteTotal ;
+        for (int i = 0; i < lesEtudiants.size(); i++)
+        {
+            noteTotal = getLesEtudiants(lesEtudiants.size()-i)
+        }
+
+        Double test = noteTotal/nbNote;
 
 
-
-        return "15";
+        return "test";
     }
 }
